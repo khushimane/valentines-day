@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Valentine ❤️</title>
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+  font-family:Arial, sans-serif;
+}
+.card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+h1{color:#e6005c;}
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  background:#ff4d6d;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+.hidden{display:none;}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Happy Valentine’s ❤️</h1>
+  <p>For <b>Karunya</b></p>
+  <button onclick="show()">Open My Heart 💌</button>
+  <p id="msg" class="hidden">You are my forever 💖</p>
+</div>
+
+<script>
+function show(){
+  document.getElementById("msg").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
